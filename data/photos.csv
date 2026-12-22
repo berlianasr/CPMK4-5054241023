@@ -1,0 +1,11 @@
+file,nrp_frame,role,fine_edge
+data/working/1.png,data/raw/1_nrp.jpg,foreground,1
+data/working/2.png,data/raw/2_nrp.jpg,foreground,1
+data/working/3.png,data/raw/3_nrp.jpg,foreground,0
+data/working/4.png,data/raw/4_nrp.jpg,foreground,0
+data/working/5.png,data/raw/5_nrp.jpg,background,0
+data/working/6.png,data/raw/6_nrp.jpg,background,0
+data/working/7.png,data/raw/7_nrp.jpg,background,0
+data/working/8.png,data/raw/8_nrp.jpg,background,0
+data/working/9.png,data/raw/9_nrp.jpg,reference,0
+data/working/10.png,data/raw/10_nrp.jpg,reference,0
