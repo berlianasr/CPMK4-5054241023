@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 from PIL import Image, ExifTags
 from skimage.metrics import structural_similarity, peak_signal_noise_ratio
 
-ROOT = Path.cwd()
+ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "outputs"
 SEED = 23
 random.seed(SEED)
