@@ -1,5 +1,5 @@
 id,foreground,background,trimap,reference,x,y,width,lighting_diff
-p01,data/working/1.png,data/working/5.png,data/trimaps/1.png,data/working/9.png,90,350,400,1
-p02,data/working/2.png,data/working/6.png,data/trimaps/2.png,data/working/10.png,360,310,300,0
-p03,data/working/3.png,data/working/7.png,data/trimaps/3.png,,390,260,260,0
-p04,data/working/4.png,data/working/8.png,data/trimaps/4.png,,280,350,440,1
+p01,data/working/1.png,data/working/5.png,data\trimaps\1.png,data/working/9.png,90,350,400,1
+p02,data/working/2.png,data/working/6.png,data\trimaps\2.png,data/working/10.png,360,310,300,0
+p03,data/working/3.png,data/working/7.png,data\trimaps\3.png,,390,260,260,0
+p04,data/working/4.png,data/working/8.png,data\trimaps\4.png,,280,350,440,1
